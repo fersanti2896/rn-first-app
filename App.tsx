@@ -6,6 +6,7 @@ import { CounterScreen } from './src/presentation/screens/CounterScreen';
 import { PaperProvider } from 'react-native-paper';
 import { CounterM3Screen } from './src/presentation/screens/CounterM3Screen';
 import Ionicons from '@react-native-vector-icons/ionicons';
+import { BoxObjectModelScreen, DimensionScreen } from './src/presentation/screens';
 
 export const App = () => {
   return (
@@ -14,7 +15,9 @@ export const App = () => {
     }}>
       <SafeAreaView style={{ flex: 1 }}>
         {/* <CounterScreen /> */}
-        <CounterM3Screen />
+        {/* <CounterM3Screen /> */}
+        {/* <BoxObjectModelScreen /> */}
+        <DimensionScreen />
       </SafeAreaView>
     </PaperProvider>
   )
